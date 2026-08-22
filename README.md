@@ -1,28 +1,20 @@
 # Hi, I'm Hira Nasir 👋
 
-## Junior Data Analyst
+👋 Hi, I'm Hira Nasir
+📍 Lahore, Pakistan | Open to Relocation (Riyadh)
 
-I am a Junior Data Analyst with hands-on experience in SQL, Microsoft Excel, and Power BI. I enjoy working with data to solve real-world business problems and create meaningful dashboards.
+🎯 Data Analyst | Performance Monitoring | Transport Operations
+📊 8+ years government operations + 1+ year hands-on data analytics
+🚌 2 years Transport Department experience (TDAS database, route permits, performance reporting)
 
-### Skills
-- SQL
-- Microsoft Excel
-- Power BI
-- Python (Learning)
-- Data Cleaning
-- Data Visualization
-- Dashboard Development
+🔧 Tools: SQL | Microsoft Excel | Power BI | Python (Pandas, Matplotlib)
+📈 Specialization: KPI Dashboards | Operational Analytics | Data Integrity | Stakeholder Reporting
 
-### Featured Projects
-- 🏥 Healthcare Data Analytics (SQL)
-- 📊 HR Dashboard (Excel)
-- 📈 Product Sales Dashboard (Excel)
-- 📉 Power BI Dashboards (Coming Soon)
-
-### Currently Learning
-- Python for Data Analysis
-- Advanced SQL
-- Power BI
+📂 Featured Projects:
+• Healthcare Analytics (55,500+ records) — SQL + Power BI
+• HR Analytics Dashboard — Excel Pivot & KPIs
+• e-FOAS Operational Tracking — Government correspondence analytics (409+ items)
+• Sales Performance Dashboard — Power Pivot & Data Model
 
 ### Connect with Me
 - LinkedIn: https://www.linkedin.com/in/hira-nasir-448635a5
