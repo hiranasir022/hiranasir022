@@ -22,7 +22,7 @@ Today, I focus on transforming raw data into **actionable insights** through int
 |----------|-------|
 | **Databases & Querying** | SQL (MySQL, PostgreSQL), Excel Power Query |
 | **Data Visualization** | Microsoft Excel, Power BI, Matplotlib |
-| **Programming** | Python (Pandas, NumPy, Matplotlib) |
+| **Programming** | Python Basic |
 | **Other** | Data Cleaning, EDA, KPI Dashboards, Report Automation |
 
 ---
